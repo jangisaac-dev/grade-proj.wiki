@@ -28,6 +28,7 @@
 - Discord와 같은 기존 음성 채팅 프로그램에 bot과 같은 서비스로 접근하여 실시간 음성 데이터를 텍스트화 합니다.
 
 - 실시간으로 입력된 음성 데이터를 데시벨이 낮을때 자르는 방식을 사용하여 Open AI 사에서 제공하는 [Whisper]를 통해 텍스트화 하고, Notion이나 Evernote와 같은 앱에 자동으로 기록해주는 시스템입니다.
+https://github.com/openai/whisper
 - Notion은 공개된 API를 통해 등록이 가능하며
 - Whisper는 JAVA나 Python을 통해 사용합니다.
 
